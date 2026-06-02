@@ -1,0 +1,9 @@
+{
+    "scripts": {
+        "start": "npx ws --directory ."
+    },
+    "devDependencies": {
+        "local-web-server": "^5.4.0",
+        "prettier": "^3.6.2"
+    }
+}
